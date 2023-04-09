@@ -20,7 +20,7 @@ imail要求至少使用 Go 1.15 或更高的版本进行编译，具体安装步
 
 ```
 # 克隆仓库到 "imail" 子目录
-git clone --depth 1 https://github.com/midoks/imail.git
+git clone --depth 1 https://github.com/doumail/imail.git
 # 修改工作目录
 cd imail
 # 编译主程序，这个步骤会下载所有依赖
@@ -28,7 +28,7 @@ go build imail.go
 ```
 
 ### 邮件域名配置
-- [域名配置](https://github.com/midoks/imail/wiki/%E9%82%AE%E4%BB%B6%E5%9F%9F%E5%90%8D%E9%85%8D%E7%BD%AE)
+- [域名配置](https://github.com/doumail/imail/wiki/%E9%82%AE%E4%BB%B6%E5%9F%9F%E5%90%8D%E9%85%8D%E7%BD%AE)
 
 ### ssl配置
 ```
@@ -39,10 +39,10 @@ cd custom && mkdir ssl && ../../imail cert -ca=true -duration=8760h0m0s -host=my
 ## 快速安装
 
 ```
-curl -fsSL  https://raw.githubusercontent.com/midoks/imail/master/scripts/install.sh | sh
+curl -fsSL  https://raw.githubusercontent.com/doumail/imail/master/scripts/install.sh | sh
 ```
 
 ## 快速开发
 ```
-curl -fsSL  https://raw.githubusercontent.com/midoks/imail/master/scripts/install_dev.sh | sh
+curl -fsSL  https://raw.githubusercontent.com/doumail/imail/master/scripts/install_dev.sh | sh
 ```
